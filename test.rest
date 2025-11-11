@@ -1,1 +1,18 @@
-GET  http://localhost:7272/
+### Test Get /dashboard Website
+GET  http://localhost:7272/dashboard
+
+### DATA endpoint
+GET GET  http://localhost:7272/api/data
+
+### DATA Endpoint For Adding A User
+POST  http://localhost:7272/api/data 
+ Content-Type: application/json
+
+
+{
+   "name": "xoxo"
+}
+### DATA endpoint for deleting a user
+DELETE  http://localhost:7272/api/data
+ 
+ 
